@@ -1,6 +1,6 @@
 # Hi there, I'm Grzegorz 👋 🛡️
 
-**Junior Cybersecurity & DevSecOps Engineer | SOC Automation | Cloud Security**
+**Cybersecurity & DevSecOps Engineer | SOC Automation | Cloud Security**
 
 I am transitioning my extensive experience in project management and infrastructure into the world of Cybersecurity and DevSecOps. I specialize in building secure cloud environments, automating security operations, and analyzing network traffic. 
 
